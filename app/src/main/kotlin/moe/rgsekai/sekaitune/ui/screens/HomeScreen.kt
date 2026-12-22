@@ -330,6 +330,24 @@ private fun HomeContent(
 
                     }
 
+                    if (uiState.recentlyPlayed.isNotEmpty()) {
+                        sectionSpacer("recently_played")
+                        item(key = "home_recently_played", contentType = "recently_played") {
+                            Column(modifier = Modifier.animateItem()) {
+                                HomeSectionHeader(title = "Recently Played")
+                                RecentlyPlayedSection(
+                                    songs = uiState.recentlyPlayed,
+                                    mediaMetadata = mediaMetadata,
+                                    isPlaying = isPlaying,
+                                    navController = navController,
+                                    playerConnection = playerConnection,
+                                    menuState = menuState,
+                                    haptic = haptic,
+                                )
+                            }
+                        }
+                    }
+
                     if (uiState.speedDialItems.isNotEmpty()) {
                         sectionSpacer("speed_dial")
                         item(
