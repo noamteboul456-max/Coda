@@ -38,6 +38,7 @@ sealed interface HomeScreenState {
 data class HomeUiState(
     val quickPicks: ImmutableList<Song>,
     val heroItems: ImmutableList<HeroCardItem> = ImmutableList.of(),
+    val recentlyPlayed: ImmutableList<Song> = ImmutableList.of(),
     val speedDialItems: ImmutableList<LocalItem>,
     val forgottenFavorites: ImmutableList<Song>,
     val keepListening: ImmutableList<LocalItem>,
