@@ -1,12 +1,12 @@
 <div align="center">
 
-  <img src="docs/assets/hero-banner.svg" width="100%" alt="Sekai Tune — Open-Source YouTube Music Client">
+  <img src="docs/assets/hero-banner.svg" width="100%" alt="Coda — Open-Source YouTube Music Client">
 
   <p>
-    <strong>Sekai Tune is an open-source, privacy-focused YouTube Music client for Android built with Jetpack Compose and Material 3 design.</strong>
+    <strong>Coda is an open-source, privacy-focused YouTube Music client for Android built with Jetpack Compose and Material 3 design.</strong>
   </p>
 
-  ![Sekai Tune Now Playing](https://sekainest.sekainest.workers.dev/now-playing/TwDPVPNcw8bxwq1De8s2MlE5ETi1.svg?theme=dark)
+  ![Coda Now Playing](https://sekainest.sekainest.workers.dev/now-playing/TwDPVPNcw8bxwq1De8s2MlE5ETi1.svg?theme=dark)
   <br />
   <sub>Show your live playback on <b>GitHub, Notion, websites</b>, or your own <b>custom self-hosted service</b> — see the <a href="docs/GITHUB_NOW_PLAYING.md">Live Now Playing Setup &amp; Privacy Guide</a>.</sub>
 
@@ -42,12 +42,12 @@ When installing the APK, Android may display a Google Play Protect prompt statin
 
 <div align="center">
 
-  <img src="docs/assets/home_screen.jpg" width="32%" alt="Sekai Tune Home Screen and Quick Picks">
-  <img src="docs/assets/player.jpg" width="32%" alt="Sekai Tune Now Playing Player Screen">
-  <img src="docs/assets/lyrics.jpg" width="32%" alt="Sekai Tune Live Synced Lyrics and Translation">
-  <img src="docs/assets/song_menu.jpg" width="32%" alt="Sekai Tune Song Options and Actions Menu">
-  <img src="docs/assets/queue.jpg" width="32%" alt="Sekai Tune Audio Queue and Management">
-  <img src="docs/assets/new_releases.jpg" width="32%" alt="Sekai Tune Explore New Releases and Discover">
+  <img src="docs/assets/home_screen.jpg" width="32%" alt="Coda Home Screen and Quick Picks">
+  <img src="docs/assets/player.jpg" width="32%" alt="Coda Now Playing Player Screen">
+  <img src="docs/assets/lyrics.jpg" width="32%" alt="Coda Live Synced Lyrics and Translation">
+  <img src="docs/assets/song_menu.jpg" width="32%" alt="Coda Song Options and Actions Menu">
+  <img src="docs/assets/queue.jpg" width="32%" alt="Coda Audio Queue and Management">
+  <img src="docs/assets/new_releases.jpg" width="32%" alt="Coda Explore New Releases and Discover">
 
 </div>
 
@@ -58,7 +58,7 @@ When installing the APK, Android may display a Google Play Protect prompt statin
 *Enjoy fast streaming with no ads inside the app, live synced lyrics, customizable audio effects, and rich personalization without tracking or bloat.*
 
 <p align="center">
-  <img src="docs/assets/feature-bento.svg" width="100%" alt="Sekai Tune Key Features">
+  <img src="docs/assets/feature-bento.svg" width="100%" alt="Coda Key Features">
 </p>
 
 <details>
@@ -166,15 +166,15 @@ cd sekai-tune
   <a href="docs/SEKAI_TUNE_ADDON_DEVELOPER_GUIDE.md"><img src="https://img.shields.io/badge/Developer-Addon_Guide-00C853?style=for-the-badge&logo=gitbook&logoColor=white" alt="Addon Developer Guide"></a>
 </p>
 
-Sekai Tune supports custom audio provider addons to stream high-quality and lossless audio (such as FLAC and Hi-Res formats). By adding custom audio sources in **Settings > Sources**, you can unlock higher fidelity playback and integrate personal or remote music libraries.
+Coda supports custom audio provider addons to stream high-quality and lossless audio (such as FLAC and Hi-Res formats). By adding custom audio sources in **Settings > Sources**, you can unlock higher fidelity playback and integrate personal or remote music libraries.
 
-Sekai Tune's addon protocol is **fully compatible with third-party client addons (such as BitChord addons)** as well as custom self-hosted REST providers.
+Coda's addon protocol is **fully compatible with third-party client addons (such as BitChord addons)** as well as custom self-hosted REST providers.
 
 > [!NOTE]  
-> **Disclaimer:** Sekai Tune itself does not host, provide, distribute, or operate any media files, audio streams, or third-party addons. Users are solely responsible for any custom or external addons they choose to configure.
+> **Disclaimer:** Coda itself does not host, provide, distribute, or operate any media files, audio streams, or third-party addons. Users are solely responsible for any custom or external addons they choose to configure.
 
 Want to build or host your own addon? Check out our complete guide:
-👉 [**Sekai Tune Addon Developer Guide**](docs/SEKAI_TUNE_ADDON_DEVELOPER_GUIDE.md)
+👉 [**Coda Addon Developer Guide**](docs/SEKAI_TUNE_ADDON_DEVELOPER_GUIDE.md)
 
 <img src="docs/assets/divider-wave.svg" width="100%" alt="">
 
@@ -184,7 +184,7 @@ Want to build or host your own addon? Check out our complete guide:
   <a href="PRIVACY.md"><img src="https://img.shields.io/badge/Privacy-Notice-5C6BC0?style=for-the-badge&logo=shield&logoColor=white" alt="Privacy Notice"></a>
 </p>
 
-Sekai Tune is built with privacy as a foundational principle:
+Coda is built with privacy as a foundational principle:
 - Most core app data (library, playback history, settings, and credentials) remains strictly on your device with zero telemetry or third-party analytics.
 - Google Firebase is used strictly for online real-time features (Together Online, display name, profile picture, and Buddy List); your app settings, API keys, and account sessions stay local and are never uploaded to Firebase.
 
@@ -194,7 +194,7 @@ For complete details on data handling and external endpoints, read our [Privacy 
 
 ## 💖 Support the Project
 
-Sekai Tune is free, open-source software developed in personal time. If you enjoy the app and want to support ongoing maintenance:
+Coda is free, open-source software developed in personal time. If you enjoy the app and want to support ongoing maintenance:
 
 <p align="left">
   <a href="https://buymeacoffee.com/rgsekai" target="_blank">
@@ -206,7 +206,7 @@ Sekai Tune is free, open-source software developed in personal time. If you enjo
 
 ## 🌍 Globalization
 
-Sekai Tune belongs to everyone. Help us localize the experience for your region.
+Coda belongs to everyone. Help us localize the experience for your region.
 
 <p align="left">
   <a href="https://hosted.weblate.org/engage/sekai-tune/">
@@ -239,7 +239,7 @@ Follow updates and projects on GitHub:
 
 <br>
 
-Sekai Tune is built on the shoulders of the open-source community:
+Coda is built on the shoulders of the open-source community:
 
 * **[ArchiveTune](https://github.com/ArchiveTune/ArchiveTune)** & **[InnerTune](https://github.com/z-huang/InnerTune)** — The foundational upstream music player architecture this app is forked and developed from.
 * **[Echo Music](https://github.com/brahmkshatriya/echo)** and **[Mochy](https://github.com/realidkroo/Mochy-Music)** — Design and feature inspiration.
@@ -248,7 +248,7 @@ Sekai Tune is built on the shoulders of the open-source community:
 * **[Material Color Utilities](https://github.com/material-foundation/material-color-utilities)** — Dynamic theming extraction.
 * **[Read You](https://github.com/Ashinch/ReadYou)** and **[Seal](https://github.com/JunkFood02/Seal)** — UI component design inspiration.
 * **[Laya](https://github.com/impin2rex/Laya)** (by Pintu Das) & **[BitChord](https://github.com/kushagrasinghx/BitChord)** (by Kushagra Singh) — The Windows desktop version in `desktop/` is based on Laya, which is a fork of BitChord (both licensed under GPL-3.0 with copyright notices preserved).
-* **Translators, beta testers, and contributors** who continue to test, translate, and improve Sekai Tune.
+* **Translators, beta testers, and contributors** who continue to test, translate, and improve Coda.
 
 </details>
 
@@ -266,7 +266,7 @@ This project is licensed under the **GNU General Public License v3.0** (GPL-3.0)
 
 ## ⚖️ Legal Disclaimer
 
-Sekai Tune is an independent, third-party client.
+Coda is an independent, third-party client.
 - It is **not** affiliated with, endorsed by, or sponsored by Google LLC or YouTube.
 - It does not bypass YouTube's technical copy protections.
 - Users are encouraged to support artists by purchasing music and subscriptions through official channels.
