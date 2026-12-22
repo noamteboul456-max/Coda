@@ -111,6 +111,7 @@ data class AccountChannelUiModel(
 private data class HomeLocalContent(
     val quickPicks: List<Song>,
     val heroItems: List<HeroCardItem>,
+    val recentlyPlayed: List<Song>,
     val speedDialItems: List<LocalItem>,
     val forgottenFavorites: List<Song>,
     val keepListening: List<LocalItem>,
@@ -131,6 +132,7 @@ private data class HomeContent(
     val hasContent: Boolean
         get() =
             local.quickPicks.isNotEmpty() ||
+                local.recentlyPlayed.isNotEmpty() ||
                 local.speedDialItems.isNotEmpty() ||
                 local.forgottenFavorites.isNotEmpty() ||
                 local.keepListening.isNotEmpty() ||
@@ -164,6 +166,7 @@ private data class HomeStateInputs(
             HomeUiState(
                 quickPicks = ImmutableList.copyOf(content.local.quickPicks),
                 heroItems = ImmutableList.copyOf(content.local.heroItems),
+                recentlyPlayed = ImmutableList.copyOf(content.local.recentlyPlayed),
                 speedDialItems = ImmutableList.copyOf(content.local.speedDialItems),
                 forgottenFavorites = ImmutableList.copyOf(content.local.forgottenFavorites),
                 keepListening = ImmutableList.copyOf(content.local.keepListening),
@@ -227,12 +230,14 @@ class HomeViewModel
                 speedDialItems,
                 forgottenFavorites,
                 keepListening,
-            ) { qp, nri, speedDial, forgotten, keep ->
+                database.recentSongs(limit = 60),
+            ) { qp, nri, speedDial, forgotten, keep, recent ->
                 val qpList = qp.orEmpty()
                 val heroList = buildHeroItems(qpList, nri)
                 HomeLocalContent(
                     quickPicks = qpList,
                     heroItems = heroList,
+                    recentlyPlayed = recent,
                     speedDialItems = speedDial,
                     forgottenFavorites = forgotten.orEmpty(),
                     keepListening = keep.orEmpty(),
