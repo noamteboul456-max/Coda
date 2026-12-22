@@ -309,15 +309,6 @@ jobs:
             echo "value=" >> "$GITHUB_OUTPUT"
           fi
 
-      - name: Verify Relay Service API Key Secret
-        env:
-          RELAY_SERVICE_API_KEY: ${{ secrets.RELAY_SERVICE_API_KEY }}
-        run: |
-          if [ -z "$RELAY_SERVICE_API_KEY" ]; then
-            echo "RELAY_SERVICE_API_KEY secret is missing"
-            exit 1
-          fi
-
       - name: Build Debug APK
         run: ./gradlew assembleGmsMobileArm64Debug
         env:
