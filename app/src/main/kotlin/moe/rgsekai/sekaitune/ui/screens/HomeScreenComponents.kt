@@ -1543,6 +1543,66 @@ fun ForgottenFavoritesSection(
 }
 
 /**
+ * Four recently played songs per horizontally swipeable page.
+ */
+@OptIn(ExperimentalFoundationApi::class)
+@Composable
+fun RecentlyPlayedSection(
+    songs: List<Song>,
+    mediaMetadata: MediaMetadata?,
+    isPlaying: Boolean,
+    navController: NavController,
+    playerConnection: PlayerConnection,
+    menuState: MenuState,
+    haptic: HapticFeedback,
+    modifier: Modifier = Modifier,
+) {
+    val pages = remember(songs) { songs.distinctBy { it.id }.chunked(4) }
+    val state = rememberLazyListState()
+    LazyRow(
+        state = state,
+        flingBehavior = rememberSnapFlingBehavior(state),
+        contentPadding = WindowInsets.systemBars.only(WindowInsetsSides.Horizontal).asPaddingValues(),
+        modifier = modifier.fillMaxWidth(),
+    ) {
+        items(pages.size, key = { "recent_page_$it" }) { page ->
+            Column(modifier = Modifier.fillParentMaxWidth().padding(end = 12.dp)) {
+                pages[page].forEach { song ->
+                    val source = remember { MutableInteractionSource() }
+                    SongListItem(
+                        song = song,
+                        showInLibraryIcon = true,
+                        isActive = song.id == mediaMetadata?.id,
+                        isPlaying = isPlaying,
+                        isSwipeable = false,
+                        modifier = Modifier.fillMaxWidth()
+                            .pressScale(source, targetScale = 0.97f)
+                            .focusable()
+                            .combinedClickable(
+                                interactionSource = source,
+                                indication = ripple(bounded = true),
+                                onClick = {
+                                    if (song.id == mediaMetadata?.id) playerConnection.player.togglePlayPause()
+                                    else playerConnection.playQueue(
+                                        if (song.song.isLocal) ListQueue(items = listOf(song.toMediaItem()))
+                                        else YouTubeQueue.radio(song.toMediaMetadata()),
+                                    )
+                                },
+                                onLongClick = {
+                                    haptic.performHapticFeedback(HapticFeedbackType.LongPress)
+                                    menuState.show {
+                                        SongMenu(originalSong = song, navController = navController, onDismiss = menuState::dismiss)
+                                    }
+                                },
+                            ),
+                    )
+                }
+            }
+        }
+    }
+}
+
+/**
  * Account Playlists section - horizontal row of YouTube playlists
  */
 @OptIn(ExperimentalFoundationApi::class)
